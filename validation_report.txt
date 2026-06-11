@@ -1,0 +1,11 @@
+Validation Report
+=================
+Database path: /mnt/data/complete_web_scraping_capstone_assignment/db/capstone.db
+Database tables: ['books_clean', 'category_summary']
+Table row counts: {'books_clean': 48, 'category_summary': 25}
+
+Python syntax check:
+PASS scraper.py
+PASS clean_data.py
+PASS capstone_db_loader.py
+PASS streamlit_app.py

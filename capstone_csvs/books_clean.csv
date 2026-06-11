@@ -1,0 +1,49 @@
+title,category,price_gbp,availability,is_in_stock,rating_text,rating_number,product_url,title_word_count,title_character_count,price_bucket,scraped_at_utc
+A Light in the Attic,Poetry,51.77,In stock,True,Three,3,https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html,5,20,Premium,2026-06-09T20:07:00.444200+00:00
+Tipping the Velvet,Historical Fiction,53.74,In stock,True,One,1,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,3,18,Premium,2026-06-09T20:07:00.444200+00:00
+Soumission,Fiction,50.1,In stock,True,One,1,https://books.toscrape.com/catalogue/soumission_998/index.html,1,10,Premium,2026-06-09T20:07:00.444200+00:00
+Sharp Objects,Mystery,47.82,In stock,True,Four,4,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,2,13,Premium,2026-06-09T20:07:00.444200+00:00
+Sapiens: A Brief History of Humankind,History,54.23,In stock,True,Five,5,https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html,6,37,Premium,2026-06-09T20:07:00.444200+00:00
+The Requiem Red,Young Adult,22.65,In stock,True,One,1,https://books.toscrape.com/catalogue/the-requiem-red_995/index.html,3,15,Mid-range,2026-06-09T20:07:00.444200+00:00
+The Dirty Little Secrets of Getting Your Dream Job,Business,33.34,In stock,True,Four,4,https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html,9,50,Mid-range,2026-06-09T20:07:00.444200+00:00
+The Coming Woman,Historical Fiction,17.93,In stock,True,Three,3,https://books.toscrape.com/catalogue/the-coming-woman_993/index.html,3,16,Budget,2026-06-09T20:07:00.444200+00:00
+The Boys in the Boat,Nonfiction,22.6,In stock,True,Four,4,https://books.toscrape.com/catalogue/the-boys-in-the-boat_992/index.html,5,20,Mid-range,2026-06-09T20:07:00.444200+00:00
+The Black Maria,Poetry,52.15,In stock,True,One,1,https://books.toscrape.com/catalogue/the-black-maria_991/index.html,3,15,Premium,2026-06-09T20:07:00.444200+00:00
+Starving Hearts,Default,13.99,Out of stock,False,Two,2,https://books.toscrape.com/catalogue/starving-hearts_990/index.html,2,15,Budget,2026-06-09T20:07:00.444200+00:00
+Shakespeare's Sonnets,Poetry,20.66,In stock,True,Four,4,https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html,2,21,Mid-range,2026-06-09T20:07:00.444200+00:00
+Set Me Free,Young Adult,17.46,In stock,True,Five,5,https://books.toscrape.com/catalogue/set-me-free_988/index.html,3,11,Budget,2026-06-09T20:07:00.444200+00:00
+Scott Pilgrim's Precious Little Life,Sequential Art,52.29,In stock,True,Five,5,https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life_987/index.html,5,36,Premium,2026-06-09T20:07:00.444200+00:00
+Rip it Up and Start Again,Music,35.02,In stock,True,Five,5,https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html,6,25,Mid-range,2026-06-09T20:07:00.444200+00:00
+Our Band Could Be Your Life,Music,57.25,In stock,True,Three,3,https://books.toscrape.com/catalogue/our-band-could-be-your-life_985/index.html,6,27,Luxury,2026-06-09T20:07:00.444200+00:00
+Olio,Poetry,23.88,In stock,True,One,1,https://books.toscrape.com/catalogue/olio_984/index.html,1,4,Mid-range,2026-06-09T20:07:00.444200+00:00
+Mesaerion: The Best Science Fiction Stories,Science Fiction,37.59,In stock,True,One,1,https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories_983/index.html,6,43,Mid-range,2026-06-09T20:07:00.444200+00:00
+Libertarianism for Beginners,Politics,51.33,In stock,True,Two,2,https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html,3,28,Premium,2026-06-09T20:07:00.444200+00:00
+It's Only the Himalayas,Travel,45.17,In stock,True,Two,2,https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html,4,23,Premium,2026-06-09T20:07:00.444200+00:00
+In Her Wake,Thriller,12.84,In stock,True,One,1,https://books.toscrape.com/catalogue/in-her-wake_980/index.html,3,11,Budget,2026-06-09T20:07:00.444200+00:00
+How Music Works,Music,37.32,Out of stock,False,Two,2,https://books.toscrape.com/catalogue/how-music-works_979/index.html,3,15,Mid-range,2026-06-09T20:07:00.444200+00:00
+Foolproof Preserving,Food and Drink,30.52,In stock,True,Three,3,https://books.toscrape.com/catalogue/foolproof-preserving_978/index.html,2,20,Mid-range,2026-06-09T20:07:00.444200+00:00
+Chase Me,Romance,25.27,In stock,True,Five,5,https://books.toscrape.com/catalogue/chase-me_977/index.html,2,8,Mid-range,2026-06-09T20:07:00.444200+00:00
+Black Dust,Mystery,34.53,In stock,True,Five,5,https://books.toscrape.com/catalogue/black-dust_976/index.html,2,10,Mid-range,2026-06-09T20:07:00.444200+00:00
+Birdsong,Classics,54.64,In stock,True,Three,3,https://books.toscrape.com/catalogue/birdsong_975/index.html,1,8,Premium,2026-06-09T20:07:00.444200+00:00
+America's Cradle of Quarterbacks,Sports,22.5,In stock,True,Three,3,https://books.toscrape.com/catalogue/americas-cradle-of-quarterbacks_974/index.html,4,32,Mid-range,2026-06-09T20:07:00.444200+00:00
+Aladdin and His Wonderful Lamp,Childrens,53.13,In stock,True,Three,3,https://books.toscrape.com/catalogue/aladdin-and-his-wonderful-lamp_973/index.html,5,30,Premium,2026-06-09T20:07:00.444200+00:00
+Worlds Elsewhere,Nonfiction,40.3,In stock,True,Five,5,https://books.toscrape.com/catalogue/worlds-elsewhere_972/index.html,2,16,Premium,2026-06-09T20:07:00.444200+00:00
+Wall and Piece,Art,44.18,In stock,True,Four,4,https://books.toscrape.com/catalogue/wall-and-piece_971/index.html,3,14,Premium,2026-06-09T20:07:00.444200+00:00
+The Four Agreements,Philosophy,17.66,In stock,True,Five,5,https://books.toscrape.com/catalogue/the-four-agreements_970/index.html,3,19,Budget,2026-06-09T20:07:00.444200+00:00
+The Five Love Languages,Self Help,31.05,In stock,True,Three,3,https://books.toscrape.com/catalogue/the-five-love-languages_969/index.html,4,23,Mid-range,2026-06-09T20:07:00.444200+00:00
+The Elephant Tree,Thriller,23.82,Out of stock,False,Five,5,https://books.toscrape.com/catalogue/the-elephant-tree_968/index.html,3,17,Mid-range,2026-06-09T20:07:00.444200+00:00
+The Bear and the Piano,Childrens,36.89,In stock,True,One,1,https://books.toscrape.com/catalogue/the-bear-and-the-piano_967/index.html,5,22,Mid-range,2026-06-09T20:07:00.444200+00:00
+Sophie's World,Philosophy,15.94,In stock,True,Five,5,https://books.toscrape.com/catalogue/sophies-world_966/index.html,2,14,Budget,2026-06-09T20:07:00.444200+00:00
+Private Paris,Mystery,47.61,In stock,True,Five,5,https://books.toscrape.com/catalogue/private-paris_965/index.html,2,13,Premium,2026-06-09T20:07:00.444200+00:00
+Modern Romance,Romance,28.26,In stock,True,Five,5,https://books.toscrape.com/catalogue/modern-romance_964/index.html,2,14,Mid-range,2026-06-09T20:07:00.444200+00:00
+Meditations,Philosophy,25.89,In stock,True,Two,2,https://books.toscrape.com/catalogue/meditations_963/index.html,1,11,Mid-range,2026-06-09T20:07:00.444200+00:00
+I Had a Nice Time And Other Lies,Humor,57.36,In stock,True,Four,4,https://books.toscrape.com/catalogue/i-had-a-nice-time-and-other-lies_962/index.html,8,32,Luxury,2026-06-09T20:07:00.444200+00:00
+Greek Mythic History,History,10.23,In stock,True,Four,4,https://books.toscrape.com/catalogue/greek-mythic-history_961/index.html,3,20,Budget,2026-06-09T20:07:00.444200+00:00
+Full Moon over Noah's Ark,Travel,49.43,In stock,True,Four,4,https://books.toscrape.com/catalogue/full-moon-over-noahs-ark_960/index.html,5,25,Premium,2026-06-09T20:07:00.444200+00:00
+Dark Notes,Erotica,19.19,In stock,True,Five,5,https://books.toscrape.com/catalogue/dark-notes_959/index.html,2,10,Budget,2026-06-09T20:07:00.444200+00:00
+Critique of Pure Reason,Philosophy,20.75,In stock,True,One,1,https://books.toscrape.com/catalogue/critique-of-pure-reason_958/index.html,4,23,Mid-range,2026-06-09T20:07:00.444200+00:00
+Bleach Vol. 1,Sequential Art,34.65,Out of stock,False,Four,4,https://books.toscrape.com/catalogue/bleach-vol-1_957/index.html,3,13,Mid-range,2026-06-09T20:07:00.444200+00:00
+Beyond Good and Evil,Philosophy,43.38,In stock,True,One,1,https://books.toscrape.com/catalogue/beyond-good-and-evil_956/index.html,4,20,Premium,2026-06-09T20:07:00.444200+00:00
+Alice in Wonderland,Classics,55.53,In stock,True,One,1,https://books.toscrape.com/catalogue/alice-in-wonderland_955/index.html,3,19,Luxury,2026-06-09T20:07:00.444200+00:00
+Ajin: Demi-Human Volume 1,Sequential Art,57.06,In stock,True,Four,4,https://books.toscrape.com/catalogue/ajin-demi-human-volume-1_954/index.html,4,25,Luxury,2026-06-09T20:07:00.444200+00:00
+A Spy's Devotion,Historical Fiction,16.97,In stock,True,Five,5,https://books.toscrape.com/catalogue/a-spys-devotion_953/index.html,3,16,Budget,2026-06-09T20:07:00.444200+00:00

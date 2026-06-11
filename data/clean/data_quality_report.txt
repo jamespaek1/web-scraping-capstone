@@ -1,0 +1,19 @@
+Data Cleaning Quality Report
+===================================
+Rows before cleaning: 51
+Rows after cleaning: 48
+Rows removed: 3
+
+Before/After Notes:
+- Raw data included duplicate, blank-title, and missing-price examples.
+- Cleaning removed duplicate and malformed rows.
+- Clean data is ready for analysis, database import, and dashboard visualization.
+
+Transformations completed:
+- Converted price_text into numeric price_gbp.
+- Converted rating_text into numeric rating_number.
+- Created is_in_stock boolean field.
+- Created title_word_count.
+- Created title_character_count.
+- Created price_bucket.
+- Created category_summary aggregation table.

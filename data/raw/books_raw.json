@@ -1,0 +1,512 @@
+[
+  {
+    "title": "A Light in the Attic",
+    "price_text": "£51.77",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Poetry",
+    "product_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Tipping the Velvet",
+    "price_text": "£53.74",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Historical Fiction",
+    "product_url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Soumission",
+    "price_text": "£50.10",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Fiction",
+    "product_url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Sharp Objects",
+    "price_text": "£47.82",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Mystery",
+    "product_url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Sapiens: A Brief History of Humankind",
+    "price_text": "£54.23",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "History",
+    "product_url": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Requiem Red",
+    "price_text": "£22.65",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Young Adult",
+    "product_url": "https://books.toscrape.com/catalogue/the-requiem-red_995/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Dirty Little Secrets of Getting Your Dream Job",
+    "price_text": "£33.34",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Business",
+    "product_url": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Coming Woman",
+    "price_text": "£17.93",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Historical Fiction",
+    "product_url": "https://books.toscrape.com/catalogue/the-coming-woman_993/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Boys in the Boat",
+    "price_text": "£22.60",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Nonfiction",
+    "product_url": "https://books.toscrape.com/catalogue/the-boys-in-the-boat_992/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Black Maria",
+    "price_text": "£52.15",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Poetry",
+    "product_url": "https://books.toscrape.com/catalogue/the-black-maria_991/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Starving Hearts",
+    "price_text": "£13.99",
+    "availability": "Out of stock",
+    "rating_text": "Two",
+    "category": "Default",
+    "product_url": "https://books.toscrape.com/catalogue/starving-hearts_990/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Shakespeare's Sonnets",
+    "price_text": "£20.66",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Poetry",
+    "product_url": "https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Set Me Free",
+    "price_text": "£17.46",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Young Adult",
+    "product_url": "https://books.toscrape.com/catalogue/set-me-free_988/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Scott Pilgrim's Precious Little Life",
+    "price_text": "£52.29",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Sequential Art",
+    "product_url": "https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life_987/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Rip it Up and Start Again",
+    "price_text": "£35.02",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Music",
+    "product_url": "https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Our Band Could Be Your Life",
+    "price_text": "£57.25",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Music",
+    "product_url": "https://books.toscrape.com/catalogue/our-band-could-be-your-life_985/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Olio",
+    "price_text": "£23.88",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Poetry",
+    "product_url": "https://books.toscrape.com/catalogue/olio_984/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Mesaerion: The Best Science Fiction Stories",
+    "price_text": "£37.59",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Science Fiction",
+    "product_url": "https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories_983/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Libertarianism for Beginners",
+    "price_text": "£51.33",
+    "availability": "In stock",
+    "rating_text": "Two",
+    "category": "Politics",
+    "product_url": "https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "It's Only the Himalayas",
+    "price_text": "£45.17",
+    "availability": "In stock",
+    "rating_text": "Two",
+    "category": "Travel",
+    "product_url": "https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "In Her Wake",
+    "price_text": "£12.84",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Thriller",
+    "product_url": "https://books.toscrape.com/catalogue/in-her-wake_980/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "How Music Works",
+    "price_text": "£37.32",
+    "availability": "Out of stock",
+    "rating_text": "Two",
+    "category": "Music",
+    "product_url": "https://books.toscrape.com/catalogue/how-music-works_979/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Foolproof Preserving",
+    "price_text": "£30.52",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Food and Drink",
+    "product_url": "https://books.toscrape.com/catalogue/foolproof-preserving_978/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Chase Me",
+    "price_text": "£25.27",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Romance",
+    "product_url": "https://books.toscrape.com/catalogue/chase-me_977/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Black Dust",
+    "price_text": "£34.53",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Mystery",
+    "product_url": "https://books.toscrape.com/catalogue/black-dust_976/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Birdsong",
+    "price_text": "£54.64",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Classics",
+    "product_url": "https://books.toscrape.com/catalogue/birdsong_975/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "America's Cradle of Quarterbacks",
+    "price_text": "£22.50",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Sports",
+    "product_url": "https://books.toscrape.com/catalogue/americas-cradle-of-quarterbacks_974/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Aladdin and His Wonderful Lamp",
+    "price_text": "£53.13",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Childrens",
+    "product_url": "https://books.toscrape.com/catalogue/aladdin-and-his-wonderful-lamp_973/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Worlds Elsewhere",
+    "price_text": "£40.30",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Nonfiction",
+    "product_url": "https://books.toscrape.com/catalogue/worlds-elsewhere_972/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Wall and Piece",
+    "price_text": "£44.18",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Art",
+    "product_url": "https://books.toscrape.com/catalogue/wall-and-piece_971/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Four Agreements",
+    "price_text": "£17.66",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Philosophy",
+    "product_url": "https://books.toscrape.com/catalogue/the-four-agreements_970/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Five Love Languages",
+    "price_text": "£31.05",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Self Help",
+    "product_url": "https://books.toscrape.com/catalogue/the-five-love-languages_969/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Elephant Tree",
+    "price_text": "£23.82",
+    "availability": "Out of stock",
+    "rating_text": "Five",
+    "category": "Thriller",
+    "product_url": "https://books.toscrape.com/catalogue/the-elephant-tree_968/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "The Bear and the Piano",
+    "price_text": "£36.89",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Childrens",
+    "product_url": "https://books.toscrape.com/catalogue/the-bear-and-the-piano_967/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Sophie's World",
+    "price_text": "£15.94",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Philosophy",
+    "product_url": "https://books.toscrape.com/catalogue/sophies-world_966/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Private Paris",
+    "price_text": "£47.61",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Mystery",
+    "product_url": "https://books.toscrape.com/catalogue/private-paris_965/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Modern Romance",
+    "price_text": "£28.26",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Romance",
+    "product_url": "https://books.toscrape.com/catalogue/modern-romance_964/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Meditations",
+    "price_text": "£25.89",
+    "availability": "In stock",
+    "rating_text": "Two",
+    "category": "Philosophy",
+    "product_url": "https://books.toscrape.com/catalogue/meditations_963/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "I Had a Nice Time And Other Lies",
+    "price_text": "£57.36",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Humor",
+    "product_url": "https://books.toscrape.com/catalogue/i-had-a-nice-time-and-other-lies_962/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Greek Mythic History",
+    "price_text": "£10.23",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "History",
+    "product_url": "https://books.toscrape.com/catalogue/greek-mythic-history_961/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Full Moon over Noah's Ark",
+    "price_text": "£49.43",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Travel",
+    "product_url": "https://books.toscrape.com/catalogue/full-moon-over-noahs-ark_960/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Dark Notes",
+    "price_text": "£19.19",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Erotica",
+    "product_url": "https://books.toscrape.com/catalogue/dark-notes_959/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Critique of Pure Reason",
+    "price_text": "£20.75",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Philosophy",
+    "product_url": "https://books.toscrape.com/catalogue/critique-of-pure-reason_958/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Bleach Vol. 1",
+    "price_text": "£34.65",
+    "availability": "Out of stock",
+    "rating_text": "Four",
+    "category": "Sequential Art",
+    "product_url": "https://books.toscrape.com/catalogue/bleach-vol-1_957/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Beyond Good and Evil",
+    "price_text": "£43.38",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Philosophy",
+    "product_url": "https://books.toscrape.com/catalogue/beyond-good-and-evil_956/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Alice in Wonderland",
+    "price_text": "£55.53",
+    "availability": "In stock",
+    "rating_text": "One",
+    "category": "Classics",
+    "product_url": "https://books.toscrape.com/catalogue/alice-in-wonderland_955/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Ajin: Demi-Human Volume 1",
+    "price_text": "£57.06",
+    "availability": "In stock",
+    "rating_text": "Four",
+    "category": "Sequential Art",
+    "product_url": "https://books.toscrape.com/catalogue/ajin-demi-human-volume-1_954/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "A Spy's Devotion",
+    "price_text": "£16.97",
+    "availability": "In stock",
+    "rating_text": "Five",
+    "category": "Historical Fiction",
+    "product_url": "https://books.toscrape.com/catalogue/a-spys-devotion_953/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "A Light in the Attic",
+    "price_text": "£51.77",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Poetry",
+    "product_url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "",
+    "price_text": "£10.00",
+    "availability": "In stock",
+    "rating_text": "Three",
+    "category": "Unknown",
+    "product_url": "",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  },
+  {
+    "title": "Malformed Price Example",
+    "price_text": "",
+    "availability": "In stock",
+    "rating_text": "Two",
+    "category": "Testing",
+    "product_url": "https://books.toscrape.com/catalogue/malformed-price-example/index.html",
+    "page_url": "https://books.toscrape.com/",
+    "scraped_at_utc": "2026-06-09T20:07:00.444200+00:00"
+  }
+]
