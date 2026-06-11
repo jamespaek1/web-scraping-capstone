@@ -1,2 +1,2 @@
-Streamlit Community Cloud URL: http://localhost:8501
+Streamlit Community Cloud URL: https://jamespaek1-web-scraping-capstone-streamlit-app-pattsj.streamlit.app
 TODO: Paste the deployed Streamlit dashboard URL here after deployment.
